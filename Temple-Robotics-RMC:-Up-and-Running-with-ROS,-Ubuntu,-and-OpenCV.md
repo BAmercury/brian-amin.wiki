@@ -21,7 +21,9 @@ Remember to perform the **desktop-full installation**
 **ALSO NOTE:**
 When you reach step 1.4 installation, you will come across a dependency error they list on the wiki, perform the following:
 
-    sudo apt-get install libgll-mesa-dev-lts-utopic
+    sudo apt-get install mesa-common-dev-lts-utopic
+    sudo apt-get install libgl1-mesa-glx-lts-utopic
+    sudo apt-get install libgl1-mesa-dev-lts-utopic
 
 When you are finished intalling, you will need to configure your workspace. Follow: [Workspace Setup](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
 
