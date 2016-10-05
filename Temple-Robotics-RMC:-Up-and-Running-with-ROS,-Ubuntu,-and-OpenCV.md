@@ -13,7 +13,8 @@ Open Terminal, and type out these following commands:
     sudo apt-get install python-scipy
     sudo apt-get install ipython
 ## OpenCV
-Will post a guide to installing OpenCV in full detail here soon. We will be using OpenCV 2.4.9
+Run this in terminal:
+    sudo apt-get install libopencv-dev python-opencv
 
 ## ROS Indigo
 Follow this [ROS Installation Guide](http://wiki.ros.org/indigo/Installation/Ubuntu)
@@ -25,6 +26,20 @@ Remember to source your setup.bash files (You will need to source these files an
 
     source /opt/ros/indigo/setup.bash
     source devel/setup.bash
+# Getting OpenCV working with ROS
+**NOTE: YOU MAY WANT TO DO SOME ROS TUTORIALS BEFORE YOU JUMP INTO DOING THIS**
+You'll need to download TWO packages to add into your catkin_ws src package folder:
+https://github.com/ethz-asl/opencv2_catkin (Download as a ZIP, extract and place into catkin_ws/src
+
+https://github.com/ethz-asl/opencv2_catkin (Download as a ZIP, extract and place into catkin_ws/src
+
+Now when you create a package that you will use with your OpenCV code you will need to edit the CMakeLists file to show/find packages for opencv2_catkin:
+
+    find_package(catkin REQUIRED COMPONENTS
+      rospy
+      opencv2_catkin
+    )
+On my Github you can look at the OpenCVResources folder, and check out CMakeLists.txt and just follow along that as a guideline.
 
 # ROS Tutorials
 Go here [LINK](http://wiki.ros.org/ROS/Tutorials) or follow through the list:
