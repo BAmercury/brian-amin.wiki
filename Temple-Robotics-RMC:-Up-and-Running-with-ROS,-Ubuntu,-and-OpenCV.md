@@ -31,7 +31,7 @@ Remember to source your setup.bash files (You will need to source these files an
 You'll need to download TWO packages to add into your catkin_ws src package folder:
 https://github.com/ethz-asl/opencv2_catkin (Download as a ZIP, extract and place into catkin_ws/src
 
-https://github.com/ethz-asl/opencv2_catkin (Download as a ZIP, extract and place into catkin_ws/src
+https://github.com/catkin/catkin_simple (Download as a ZIP, extract and place into catkin_ws/src
 
 Now when you create a package that you will use with your OpenCV code you will need to edit the CMakeLists file to show/find packages for opencv2_catkin:
 
